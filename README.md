@@ -27,3 +27,30 @@ This is a list of Google and its ecosystem alternatives.
 <li><a href="https://hister.org" target="_blank" rel="noopener noreferrer">Hister</a></li>
 </ol>
 
+<h2>Browsers</h2>
+<p>To fully secure your workflow, pair your private search engine with a privacy-respecting web browser.</p>
+
+<ol>
+  <li><a href="https://mozilla.org" target="_blank" rel="noopener noreferrer">Firefox</a></li>
+  <li><a href="https://brave.com" target="_blank" rel="noopener noreferrer">Brave</a></li>
+  <li><a href="https://torproject.org" target="_blank" rel="noopener noreferrer">Tor Browser</a></li>
+  <li><a href="https://mullvad.net" target="_blank" rel="noopener noreferrer">Mullvad Browser</a></li>
+  <li><a href="https://librewolf.net" target="_blank" rel="noopener noreferrer">LibreWolf</a></li>
+  <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">Ungoogled Chromium</a></li>
+  <li><a href="https://waterfox.net" target="_blank" rel="noopener noreferrer">Waterfox</a></li>
+  <li><a href="https://pale-moon.org" target="_blank" rel="noopener noreferrer">Pale Moon</a></li>
+  <li><a href="https://vivaldi.com" target="_blank" rel="noopener noreferrer">Vivaldi</a></li>
+  <li><a href="https://fedoraproject.org" target="_blank" rel="noopener noreferrer">Epiphany (GNOME Web)</a></li>
+  <li><a href="https://netsurf-browser.org" target="_blank" rel="noopener noreferrer">NetSurf</a></li>
+  <li><a href="https://falkon.org" target="_blank" rel="noopener noreferrer">Falkon</a></li>
+  <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">Vanadium (Android)</a></li>
+  <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">Mull (Android)</a></li>
+  <li><a href="https://duckduckgo.com" target="_blank" rel="noopener noreferrer">DuckDuckGo Browser</a></li>
+  <li><a href="https://qutebrowser.org" target="_blank" rel="noopener noreferrer">Qutebrowser</a></li>
+  <li><a href="https://invisible-island.net" target="_blank" rel="noopener noreferrer">Lynx</a></li>
+  <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">Luakit</a></li>
+  <li><a href="https://opera.com" target="_blank" rel="noopener noreferrer">Opera Crypto Browser</a></li>
+  <li><a href="https://browsh.org" target="_blank" rel="noopener noreferrer">Browsh</a></li>
+</ol>
+
+
