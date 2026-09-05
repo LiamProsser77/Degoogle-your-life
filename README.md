@@ -27,7 +27,7 @@ This is a list of Google and its ecosystem alternatives.
 <li><a href="https://hister.org" target="_blank" rel="noopener noreferrer">Hister</a></li>
 </ol>
 
-<h2>Browsers</h2>
+<h2>Browser</h2>
 <p>To fully secure your workflow, pair your private search engine with a privacy-respecting web browser.</p>
 
 <ol>
@@ -52,5 +52,32 @@ This is a list of Google and its ecosystem alternatives.
   <li><a href="https://opera.com" target="_blank" rel="noopener noreferrer">Opera Crypto Browser</a></li>
   <li><a href="https://browsh.org" target="_blank" rel="noopener noreferrer">Browsh</a></li>
 </ol>
+
+<h2>Operating Systems</h2>
+<p>To establish absolute control over your digital footprint, migrate away from big-tech platforms to a security-hardened or open-source operating system.</p>
+
+<ol>
+  <li><a href="https://grapheneos.org" target="_blank" rel="noopener noreferrer">GrapheneOS (Mobile)</a></li>
+  <li><a href="https://tails.net" target="_blank" rel="noopener noreferrer">Tails (Live OS)</a></li>
+  <li><a href="https://qubes-os.org" target="_blank" rel="noopener noreferrer">Qubes OS</a></li>
+  <li><a href="https://whonix.org" target="_blank" rel="noopener noreferrer">Whonix</a></li>
+  <li><a href="https://calyxos.org" target="_blank" rel="noopener noreferrer">CalyxOS (Mobile)</a></li>
+  <li><a href="https://lineageos.org" target="_blank" rel="noopener noreferrer">LineageOS (Mobile)</a></li>
+  <li><a href="https://divestos.org" target="_blank" rel="noopener noreferrer">DivestOS (Mobile)</a></li>
+  <li><a href="https://debian.org" target="_blank" rel="noopener noreferrer">Debian GNU/Linux</a></li>
+  <li><a href="https://getfedora.org" target="_blank" rel="noopener noreferrer">Fedora Linux</a></li>
+  <li><a href="https://archlinux.org" target="_blank" rel="noopener noreferrer">Arch Linux</a></li>
+  <li><a href="https://linuxmint.com" target="_blank" rel="noopener noreferrer">Linux Mint</a></li>
+  <li><a href="https://system76.com" target="_blank" rel="noopener noreferrer">Pop!_OS</a></li>
+  <li><a href="https://gnu.org" target="_blank" rel="noopener noreferrer">GNU Guix System</a></li>
+  <li><a href="https://nixos.org" target="_blank" rel="noopener noreferrer">NixOS</a></li>
+  <li><a href="https://pureos.net" target="_blank" rel="noopener noreferrer">PureOS</a></li>
+  <li><a href="https://ubports.com" target="_blank" rel="noopener noreferrer">Ubuntu Touch (Mobile)</a></li>
+  <li><a href="https://postmarketos.org" target="_blank" rel="noopener noreferrer">postmarketOS (Mobile)</a></li>
+  <li><a href="https://freebsd.org" target="_blank" rel="noopener noreferrer">FreeBSD</a></li>
+  <li><a href="https://openbsd.org" target="_blank" rel="noopener noreferrer">OpenBSD</a></li>
+  <li><a href="https://haiku-os.org" target="_blank" rel="noopener noreferrer">Haiku OS</a></li>
+</ol>
+
 
 
