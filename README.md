@@ -53,7 +53,7 @@ This is a list of Google and its ecosystem alternatives.
   <li><a href="https://browsh.org" target="_blank" rel="noopener noreferrer">Browsh</a></li>
 </ol>
 
-<h2>Operating Systems</h2>
+<h2>Operating System</h2>
 <p>To establish absolute control over your digital footprint, migrate away from big-tech platforms to a security-hardened or open-source operating system.</p>
 
 <ol>
@@ -78,6 +78,33 @@ This is a list of Google and its ecosystem alternatives.
   <li><a href="https://openbsd.org" target="_blank" rel="noopener noreferrer">OpenBSD</a></li>
   <li><a href="https://haiku-os.org" target="_blank" rel="noopener noreferrer">Haiku OS</a></li>
 </ol>
+
+<h2>Cloud Storage, Productivity & Communication</h2>
+<p>Replace ecosystem giants with zero-knowledge cloud storage, encrypted office tools, private maps, and secure email providers.</p>
+
+<ol>
+  <li><a href="https://proton.me" target="_blank" rel="noopener noreferrer">Proton Mail (Encrypted Email)</a></li>
+  <li><a href="https://tuta.com" target="_blank" rel="noopener noreferrer">Tuta Mail (E2EE Email & Calendar)</a></li>
+  <li><a href="https://proton.me" target="_blank" rel="noopener noreferrer">Proton Drive (Storage & Docs)</a></li>
+  <li><a href="https://maps.metager.de/" target="_blank" rel="noopener noreferrer">MetaGer Maps (Privacy-First Routing)</a></li>
+  <li><a href="https://nextcloud.com" target="_blank" rel="noopener noreferrer">Nextcloud (Self-hosted Cloud)</a></li>
+  <li><a href="https://owncloud.com" target="_blank" rel="noopener noreferrer">ownCloud (Self-hosted Suite)</a></li>
+  <li><a href="https://mega.io" target="_blank" rel="noopener noreferrer">MEGA (Encrypted Storage)</a></li>
+  <li><a href="https://internxt.com" target="_blank" rel="noopener noreferrer">Internxt (Decentralized Storage)</a></li>
+  <li><a href="https://filen.io" target="_blank" rel="noopener noreferrer">Filen (Zero-Knowledge Storage)</a></li>
+  <li><a href="https://pcloud.com" target="_blank" rel="noopener noreferrer">pCloud Crypto</a></li>
+  <li><a href="https://syncthing.net" target="_blank" rel="noopener noreferrer">Syncthing (P2P File Sync)</a></li>
+  <li><a href="https://cryptpad.fr" target="_blank" rel="noopener noreferrer">CryptPad (Encrypted Real-time Docs)</a></li>
+  <li><a href="https://etherpad.org" target="_blank" rel="noopener noreferrer">Etherpad (Collaborative Docs)</a></li>
+  <li><a href="https://collaboraoffice.com" target="_blank" rel="noopener noreferrer">Collabora Online (Office Suite)</a></li>
+  <li><a href="https://onlyoffice.com" target="_blank" rel="noopener noreferrer">ONLYOFFICE (Cloud Office)</a></li>
+  <li><a href="https://openstreetmap.org" target="_blank" rel="noopener noreferrer">OpenStreetMap (Maps)</a></li>
+  <li><a href="https://organicmaps.app" target="_blank" rel="noopener noreferrer">Organic Maps (Offline Navigation)</a></li>
+  <li><a href="https://osmand.net" target="_blank" rel="noopener noreferrer">OsmAnd (Advanced Maps)</a></li>
+  <li><a href="https://qwant.com" target="_blank" rel="noopener noreferrer">Qwant Maps</a></li>
+  <li><a href="https://duckduckgo.com" target="_blank" rel="noopener noreferrer">DuckDuckGo Maps (Apple Maps Framework)</a></li>
+</ol>
+
 
 
 
