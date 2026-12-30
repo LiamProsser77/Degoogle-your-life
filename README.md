@@ -45,6 +45,7 @@ This is a list of alternatives to Google and its ecosystem.
 
 <h2>Cloud Storage, Productivity & Communication</h2>
 <p>Replace ecosystem giants with zero-knowledge cloud storage, encrypted office tools, private maps, and secure email providers.</p>
+<p>Before leaving Gmail, <a href="https://altworthy.com/alternatives/gmail" target="_blank" rel="noopener noreferrer">compare email providers on Altworthy</a> to see who owns each service, which ones offer a free plan, and where the information came from.</p>
 
 <ol>
   <li><a href="https://proton.me" target="_blank" rel="noopener noreferrer">Proton Mail (Encrypted Email)</a></li>
